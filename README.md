@@ -1,12 +1,12 @@
-# Cambios con respecto a la versión anterior:
+## Cambios con respecto a la versión anterior:
 
 * Se han duplicado todos los programas en dos modalidades, c++ y mpython.
 * Se han optimizado los programas finales en cuanto al número de datos enviados por LoRa (optimización de payload).
-* Se ha creado nueva plantilla basada en dualidad cielo-tierra.
+* Se ha creado nueva plantilla visual basada en dualidad cielo-tierra.
 * Se ha mejorado la sección de cansat mqtt.
 * Se han actualizado vídeos de tratamiento de datos.
 * Se ha actualizado la sección para saber más de cansat.
 
-# Pendiente:
-* Añadir en apartado cansat IoT con paneles de steamakersblocks y vídeos.
+## Pendiente:
+* Añadir en apartado cansat IoT paneles de steamakersblocks y vídeos.
 * Añadir apartado de cansat reconocimiento de voz. 
