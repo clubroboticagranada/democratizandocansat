@@ -52,7 +52,7 @@
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1798037295858</value>
+    <value>1798200296865</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -4832,10 +4832,92 @@
     </odePagStructure>
     <odePagStructure>
       <odePageId>page-mq7uez0b-n55zbqegr</odePageId>
-      <odeBlockId>block-mq7uq84x-rczqwh047</odeBlockId>
-      <blockName>Programas con datos en formato JSON y receptor con IoT</blockName>
+      <odeBlockId>block-my2uiet2-2kfszz483</odeBlockId>
+      <blockName>Programas con datos en formato JSON y receptor con IoT panel steamakerblocks</blockName>
       <iconName>activity</iconName>
       <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq7uez0b-n55zbqegr</odePageId>
+          <odeBlockId>block-my2uiet2-2kfszz483</odeBlockId>
+          <odeIdeviceId>idevice-my2uiet3-1bmj9ps63</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><p>Tenemos un emisor compuesto por una ESP32 STEAMakers con módulo LoRa, pantalla oled, sensor BMP280, sensor MPU6050, sensor DHT22 y GPS. Este debe recoger y enviar datos cada segundo de: tiempo transcurrido, latitud, longitud, altitud (bmp280), presión, temperatura (bmp280), humedad, y aceleración en eje Z. El receptor está compuesto por ESP32 STEAMakers con modulo LoRa y pantalla OLED de 0,96" y está conectado al PC por USB, realizando una comunicación serie, mostrando y graficando en tiempo real en el PC los datos recibidos a través de steamakersblocks. Tanto en emisor como en receptor se guardan los datos en formato CSV en microSD.</p>
+<p><strong>En este caso los datos de envío y recepción están codificados en formato JSON en formato numérico y con las cifras decimales necesarias, para evitar enviar exceso de datos a través de la comunicación LoRa</strong>. Al enviarlo en formato JSON, en recepción podemos extraer y separar fácilmente la información para mostrarla en pantalla, guardarla en microSD y graficarla en tiempo real.</p>
+<p><strong>Además en recepción nos conectamos a Internet y a un broker para publicar los datos recibidos</strong>, que posteriormente serán recogidos por una página web (panel) de steamakersblocks, que se suscribe a los temas que publicamos desde la placa.</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Ayuda" data-text-a="Ayuda" data-text-b="Ayuda"></div><div class="feedback js-feedback js-hidden" style="display: none;"><table border="1" class="exe-table" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 50.0377%;"><img src="{{context_path}}/content/resources/00_comun/logo_cpp.svg" title="logo c++" width="80" height="90" alt="logo c++" style="display: block; margin-left: auto; margin-right: auto;" /><br /></td>
+<td style="width: 50.0377%;"><img src="{{context_path}}/content/resources/00_comun/logo_micropython.svg" title="logo mpython" width="80" height="80" alt="logo mpython" style="display: block; margin-left: auto; margin-right: auto;" /><br /></td>
+</tr>
+<tr>
+<td style="width: 50.0377%;">
+<p><a href="https://www.steamakersblocks.com/web/project/3052708" title="">Código emisor</a>:</p>
+<p><img src="{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png" title="emisor completo json c" width="1000" height="787" alt="emisor completo json c" /><br /></p>
+<p><a href="https://www.steamakersblocks.com/web/project/3063406" target="_blank" rel="noopener" title="">Código receptor</a>:</p>
+<p><img src="{{context_path}}/content/resources/blobid21.png" title="receptor mqtt c++" width="1000" height="657" alt="receptor mqtt c++" /><br /></p>
+<p><br /></p>
+</td>
+<td style="width: 50.0377%;">
+<p><a href="https://www.steamakersblocks.com/web/project/3004431" target="_blank" title="" rel="noopener">Código emisor</a>:</p>
+<p><img src="{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png" title="emisor completo json mpython" width="1000" height="1221" alt="emisor completo json mpython" /></p>
+<p><a href="https://www.steamakersblocks.com/web/project/3063402" target="_blank" rel="noopener" title="">Código receptor</a>:</p>
+<p><img src="{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt_steamakers.png" title="receptor json mqtt mpython" width="1000" height="859" alt="receptor json mqtt mpython" /></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><iframe width="853" height="427" src="https://www.youtube.com/embed/msYJtnEuUVU" allowfullscreen="allowfullscreen"></iframe></p>
+<p><br /></p></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-my2uiet3-1bmj9ps63","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p>Tenemos un emisor compuesto por una ESP32 STEAMakers con módulo LoRa, pantalla oled, sensor BMP280, sensor MPU6050, sensor DHT22 y GPS. Este debe recoger y enviar datos cada segundo de: tiempo transcurrido, latitud, longitud, altitud (bmp280), presión, temperatura (bmp280), humedad, y aceleración en eje Z. El receptor está compuesto por ESP32 STEAMakers con modulo LoRa y pantalla OLED de 0,96\" y está conectado al PC por USB, realizando una comunicación serie, mostrando y graficando en tiempo real en el PC los datos recibidos a través de steamakersblocks. Tanto en emisor como en receptor se guardan los datos en formato CSV en microSD.</p>\n<p><strong>En este caso los datos de envío y recepción están codificados en formato JSON en formato numérico y con las cifras decimales necesarias, para evitar enviar exceso de datos a través de la comunicación LoRa</strong>. Al enviarlo en formato JSON, en recepción podemos extraer y separar fácilmente la información para mostrarla en pantalla, guardarla en microSD y graficarla en tiempo real.</p>\n<p><strong>Además en recepción nos conectamos a Internet y a un broker para publicar los datos recibidos</strong>, que posteriormente serán recogidos por una página web (panel) de steamakersblocks, que se suscribe a los temas que publicamos desde la placa.</p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Ayuda\" data-text-a=\"Ayuda\" data-text-b=\"Ayuda\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><table border=\"1\" class=\"exe-table\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_cpp.svg\" title=\"logo c++\" width=\"80\" height=\"90\" alt=\"logo c++\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_micropython.svg\" title=\"logo mpython\" width=\"80\" height=\"80\" alt=\"logo mpython\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3052708\" title=\"\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png\" title=\"emisor completo json c\" width=\"1000\" height=\"787\" alt=\"emisor completo json c\" /><br /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3063406\" target=\"_blank\" rel=\"noopener\" title=\"\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/blobid21.png\" title=\"receptor mqtt c++\" width=\"1000\" height=\"657\" alt=\"receptor mqtt c++\" /><br /></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3004431\" target=\"_blank\" title=\"\" rel=\"noopener\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png\" title=\"emisor completo json mpython\" width=\"1000\" height=\"1221\" alt=\"emisor completo json mpython\" /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3063402\" target=\"_blank\" rel=\"noopener\" title=\"\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt_steamakers.png\" title=\"receptor json mqtt mpython\" width=\"1000\" height=\"859\" alt=\"receptor json mqtt mpython\" /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><iframe width=\"853\" height=\"427\" src=\"https://www.youtube.com/embed/msYJtnEuUVU\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /></p></div></div>","textFeedbackInput":"Ayuda","textFeedbackTextarea":"<table border=\"1\" class=\"exe-table\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_cpp.svg\" title=\"logo c++\" width=\"80\" height=\"90\" alt=\"logo c++\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_micropython.svg\" title=\"logo mpython\" width=\"80\" height=\"80\" alt=\"logo mpython\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3052708\" title=\"\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png\" title=\"emisor completo json c\" width=\"1000\" height=\"787\" alt=\"emisor completo json c\" /><br /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3063406\" target=\"_blank\" rel=\"noopener\" title=\"\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/blobid21.png\" title=\"receptor mqtt c++\" width=\"1000\" height=\"657\" alt=\"receptor mqtt c++\" /><br /></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3004431\" target=\"_blank\" title=\"\" rel=\"noopener\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png\" title=\"emisor completo json mpython\" width=\"1000\" height=\"1221\" alt=\"emisor completo json mpython\" /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3063402\" target=\"_blank\" rel=\"noopener\" title=\"\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt_steamakers.png\" title=\"receptor json mqtt mpython\" width=\"1000\" height=\"859\" alt=\"receptor json mqtt mpython\" /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><iframe width=\"853\" height=\"427\" src=\"https://www.youtube.com/embed/msYJtnEuUVU\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mq7uez0b-n55zbqegr</odePageId>
+      <odeBlockId>block-mq7uq84x-rczqwh047</odeBlockId>
+      <blockName>Programas con datos en formato JSON y receptor con IoT panel web</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
           <key>visibility</key>
@@ -4890,9 +4972,9 @@
 </tr>
 </tbody>
 </table>
-<p><br /></p></div></div>
+<p>Como panel visualizador de datos podemos abrir <a href="{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/monitor_esp32_mqtt (2).html" target="_blank" title="" rel="noopener">esta web</a>.</p></div></div>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-mq7uq84x-kg2pei20e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p>Tenemos un emisor compuesto por una ESP32 STEAMakers con módulo LoRa, pantalla oled, sensor BMP280, sensor MPU6050, sensor DHT22 y GPS. Este debe recoger y enviar datos cada segundo de: tiempo transcurrido, latitud, longitud, altitud (bmp280), presión, temperatura (bmp280), humedad, y aceleración en eje Z. El receptor está compuesto por ESP32 STEAMakers con modulo LoRa y pantalla OLED de 0,96\" y está conectado al PC por USB, realizando una comunicación serie, mostrando y graficando en tiempo real en el PC los datos recibidos a través de steamakersblocks. Tanto en emisor como en receptor se guardan los datos en formato CSV en microSD.</p>\n<p><strong>En este caso los datos de envío y recepción están codificados en formato JSON en formato numérico y con las cifras decimales necesarias, para evitar enviar exceso de datos a través de la comunicación LoRa</strong>. Al enviarlo en formato JSON, en recepción podemos extraer y separar fácilmente la información para mostrarla en pantalla, guardarla en microSD y graficarla en tiempo real.</p>\n<p><strong>Además en recepción nos conectamos a Internet y a un broker para publicar los datos recibidos</strong>, que posteriormente serán recogidos por una página web (panel), que se suscribe a los temas que publicamos desde la placa.</p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Ayuda\" data-text-a=\"Ayuda\" data-text-b=\"Ayuda\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><table border=\"1\" class=\"exe-table\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_cpp.svg\" title=\"logo c++\" width=\"80\" height=\"90\" alt=\"logo c++\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_micropython.svg\" title=\"logo mpython\" width=\"80\" height=\"80\" alt=\"logo mpython\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3052708\" title=\"\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png\" title=\"emisor completo json c\" width=\"1000\" height=\"787\" alt=\"emisor completo json c\" /><br /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3056981\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_mqtt.png\" title=\"receptor mqtt c++\" width=\"1000\" height=\"1238\" alt=\"receptor mqtt c++\" /><br /></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3004431\" target=\"_blank\" title=\"\" rel=\"noopener\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png\" title=\"emisor completo json mpython\" width=\"1000\" height=\"1221\" alt=\"emisor completo json mpython\" /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3057620\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt.png\" title=\"receptor json mqtt mpython\" width=\"1000\" height=\"1351\" alt=\"receptor json mqtt mpython\" /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p></div></div>","textFeedbackInput":"Ayuda","textFeedbackTextarea":"<table border=\"1\" class=\"exe-table\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_cpp.svg\" title=\"logo c++\" width=\"80\" height=\"90\" alt=\"logo c++\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_micropython.svg\" title=\"logo mpython\" width=\"80\" height=\"80\" alt=\"logo mpython\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3052708\" title=\"\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png\" title=\"emisor completo json c\" width=\"1000\" height=\"787\" alt=\"emisor completo json c\" /><br /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3056981\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_mqtt.png\" title=\"receptor mqtt c++\" width=\"1000\" height=\"1238\" alt=\"receptor mqtt c++\" /><br /></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3004431\" target=\"_blank\" title=\"\" rel=\"noopener\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png\" title=\"emisor completo json mpython\" width=\"1000\" height=\"1221\" alt=\"emisor completo json mpython\" /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3057620\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt.png\" title=\"receptor json mqtt mpython\" width=\"1000\" height=\"1351\" alt=\"receptor json mqtt mpython\" /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>"}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mq7uq84x-kg2pei20e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p>Tenemos un emisor compuesto por una ESP32 STEAMakers con módulo LoRa, pantalla oled, sensor BMP280, sensor MPU6050, sensor DHT22 y GPS. Este debe recoger y enviar datos cada segundo de: tiempo transcurrido, latitud, longitud, altitud (bmp280), presión, temperatura (bmp280), humedad, y aceleración en eje Z. El receptor está compuesto por ESP32 STEAMakers con modulo LoRa y pantalla OLED de 0,96\" y está conectado al PC por USB, realizando una comunicación serie, mostrando y graficando en tiempo real en el PC los datos recibidos a través de steamakersblocks. Tanto en emisor como en receptor se guardan los datos en formato CSV en microSD.</p>\n<p><strong>En este caso los datos de envío y recepción están codificados en formato JSON en formato numérico y con las cifras decimales necesarias, para evitar enviar exceso de datos a través de la comunicación LoRa</strong>. Al enviarlo en formato JSON, en recepción podemos extraer y separar fácilmente la información para mostrarla en pantalla, guardarla en microSD y graficarla en tiempo real.</p>\n<p><strong>Además en recepción nos conectamos a Internet y a un broker para publicar los datos recibidos</strong>, que posteriormente serán recogidos por una página web (panel), que se suscribe a los temas que publicamos desde la placa.</p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Ayuda\" data-text-a=\"Ayuda\" data-text-b=\"Ayuda\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><table border=\"1\" class=\"exe-table\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_cpp.svg\" title=\"logo c++\" width=\"80\" height=\"90\" alt=\"logo c++\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_micropython.svg\" title=\"logo mpython\" width=\"80\" height=\"80\" alt=\"logo mpython\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3052708\" title=\"\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png\" title=\"emisor completo json c\" width=\"1000\" height=\"787\" alt=\"emisor completo json c\" /><br /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3056981\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_mqtt.png\" title=\"receptor mqtt c++\" width=\"1000\" height=\"1238\" alt=\"receptor mqtt c++\" /><br /></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3004431\" target=\"_blank\" title=\"\" rel=\"noopener\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png\" title=\"emisor completo json mpython\" width=\"1000\" height=\"1221\" alt=\"emisor completo json mpython\" /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3057620\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt.png\" title=\"receptor json mqtt mpython\" width=\"1000\" height=\"1351\" alt=\"receptor json mqtt mpython\" /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p>Como panel visualizador de datos podemos abrir <a href=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/monitor_esp32_mqtt (2).html\" target=\"_blank\" title=\"\" rel=\"noopener\">esta web</a>.</p></div></div>","textFeedbackInput":"Ayuda","textFeedbackTextarea":"<table border=\"1\" class=\"exe-table\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_cpp.svg\" title=\"logo c++\" width=\"80\" height=\"90\" alt=\"logo c++\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n<td style=\"width: 50.0377%;\"><img src=\"{{context_path}}/content/resources/00_comun/logo_micropython.svg\" title=\"logo mpython\" width=\"80\" height=\"80\" alt=\"logo mpython\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3052708\" title=\"\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json.png\" title=\"emisor completo json c\" width=\"1000\" height=\"787\" alt=\"emisor completo json c\" /><br /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3056981\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_mqtt.png\" title=\"receptor mqtt c++\" width=\"1000\" height=\"1238\" alt=\"receptor mqtt c++\" /><br /></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50.0377%;\">\n<p><a href=\"https://www.steamakersblocks.com/web/project/3004431\" target=\"_blank\" title=\"\" rel=\"noopener\">Código emisor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/03_reto_final/ab_emisor_lora_completo_json_2.png\" title=\"emisor completo json mpython\" width=\"1000\" height=\"1221\" alt=\"emisor completo json mpython\" /></p>\n<p><a href=\"https://www.steamakersblocks.com/web/project/3057620\" target=\"_blank\" title=\"\" rel=\"noopener\">Código receptor</a>:</p>\n<p><img src=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/ab_receptor_lora_completo_json_graficado_2_mqtt.png\" title=\"receptor json mqtt mpython\" width=\"1000\" height=\"1351\" alt=\"receptor json mqtt mpython\" /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p>Como panel visualizador de datos podemos abrir <a href=\"{{context_path}}/content/resources/01_sistemas_control/06_cansat_iot/monitor_esp32_mqtt (2).html\" target=\"_blank\" title=\"\" rel=\"noopener\">esta web</a>.</p>"}]]></jsonProperties>
           <odeComponentsOrder>2</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -4916,7 +4998,7 @@
       <odeBlockId>20251219163328ZLUWTG</odeBlockId>
       <blockName>Paneles (Dashboards)</blockName>
       <iconName>book</iconName>
-      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureOrder>6</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
           <key>visibility</key>
@@ -4972,7 +5054,7 @@
       <odeBlockId>20251219163328VQVITK</odeBlockId>
       <blockName>Paneles para dispositivos móviles</blockName>
       <iconName>book</iconName>
-      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureOrder>7</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
           <key>visibility</key>
@@ -5030,7 +5112,7 @@
       <odeBlockId>20251219163328CVSUCI</odeBlockId>
       <blockName>Paneles webs</blockName>
       <iconName>book</iconName>
-      <odePagStructureOrder>7</odePagStructureOrder>
+      <odePagStructureOrder>8</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
           <key>visibility</key>
