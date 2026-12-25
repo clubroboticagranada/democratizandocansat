@@ -4,8 +4,8 @@
 * Se han optimizado los programas finales en cuanto al número de datos enviados por LoRa (optimización de payload).
 * Se ha creado nueva plantilla visual basada en dualidad cielo-tierra.
 * Se ha mejorado y actualizado la sección de cansat mqtt.
-** Actualizado paneles web y programas
-** Añadido paneles integrados de steamakersblocks.
+  * Actualizado paneles web y programas
+  * Añadido paneles integrados de steamakersblocks.
 * Se han actualizado vídeos de tratamiento de datos.
 * Se ha actualizado la sección para saber más de cansat.
 
