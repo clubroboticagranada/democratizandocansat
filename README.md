@@ -8,6 +8,7 @@
   * Añadido paneles integrados de steamakersblocks (con vídeo).
 * Se han actualizado vídeos de tratamiento de datos.
 * Se ha actualizado la sección para saber más de cansat.
+* Se han añadido contenidos y soluciones con microblocks (adaptando y traduciendo los contenidos de toni hortal). Se han actualizado librerias y se han implementado mejoras en primeras comunicaciones y soluciones finales.
 
 ## Pendiente:
 * Añadir apartado de cansat reconocimiento de voz. 
